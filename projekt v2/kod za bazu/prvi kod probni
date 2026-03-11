@@ -1,0 +1,50 @@
+USE anketaKorisnici;
+GO
+
+-- Tablica 1: Korisnici
+CREATE TABLE Korisnici (
+    ID_korisnika INT IDENTITY(1,1) PRIMARY KEY,
+    Ime NVARCHAR(50) NOT NULL,
+    Prezime NVARCHAR(50) NOT NULL
+);
+
+
+CREATE TABLE Kupnja (
+    ID_kupnje INT IDENTITY(1,1) PRIMARY KEY,
+    ID_korisnika INT NOT NULL,
+    Lokacija NVARCHAR(100) NOT NULL,
+    Zadovoljstvo INT CHECK (Zadovoljstvo BETWEEN 1 AND 5),
+    FOREIGN KEY (ID_korisnika) REFERENCES Korisnici(ID_korisnika)
+);
+
+
+-- Tablica 2: Demografski podaci
+CREATE TABLE DemografskiPodaci (
+    ID_demografija INT IDENTITY(1,1) PRIMARY KEY,
+    ID_korisnika INT NOT NULL,
+    Dob INT,
+    Spol NVARCHAR(10),
+    Lokacija NVARCHAR(100),
+    UcestalostKorištenja NVARCHAR(50),
+    FOREIGN KEY (ID_korisnika) REFERENCES Korisnici(ID_korisnika)
+);
+
+-- Tablica 3: Ocjene proizvoda/usluge
+CREATE TABLE OcjeneProizvoda (
+    ID_ocjene INT IDENTITY(1,1) PRIMARY KEY,
+    ID_korisnika INT NOT NULL,
+    OcjenaKvaliteta INT CHECK (OcjenaKvaliteta BETWEEN 1 AND 5),
+    OcjenaCijene INT CHECK (OcjenaCijene BETWEEN 1 AND 5),
+    OcjenaPodrske INT CHECK (OcjenaPodrske BETWEEN 1 AND 5),
+    FOREIGN KEY (ID_korisnika) REFERENCES Korisnici(ID_korisnika)
+);
+
+-- Tablica 4: Prijedlozi za poboljšanje
+CREATE TABLE Prijedlozi (
+    ID_prijedloga INT IDENTITY(1,1) PRIMARY KEY,
+    ID_korisnika INT NOT NULL,
+    NajviseSvida NVARCHAR(MAX),
+    StoPromijeniti NVARCHAR(MAX),
+    DodatniPrijedlozi NVARCHAR(MAX),
+    FOREIGN KEY (ID_korisnika) REFERENCES Korisnici(ID_korisnika)
+);

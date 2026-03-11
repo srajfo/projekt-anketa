@@ -1,0 +1,40 @@
+C:\programeranje projekti i ucenje\anketa_srajfindustries\anketa_forma1\anketa_forma1\bin\Debug\anketa_forma1.exe.config
+C:\programeranje projekti i ucenje\anketa_srajfindustries\anketa_forma1\anketa_forma1\bin\Debug\anketa_forma1.exe
+C:\programeranje projekti i ucenje\anketa_srajfindustries\anketa_forma1\anketa_forma1\bin\Debug\anketa_forma1.pdb
+C:\programeranje projekti i ucenje\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.csproj.AssemblyReference.cache
+C:\programeranje projekti i ucenje\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.Form1.resources
+C:\programeranje projekti i ucenje\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.Properties.Resources.resources
+C:\programeranje projekti i ucenje\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.csproj.GenerateResource.cache
+C:\programeranje projekti i ucenje\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.csproj.CoreCompileInputs.cache
+C:\programeranje projekti i ucenje\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.exe
+C:\programeranje projekti i ucenje\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.pdb
+C:\programeranje projekti i ucenje\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.exe.config
+C:\programeranje projekti i ucenje\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.Form2.resources
+C:\Users\ucenik\Desktop\4.raz rm\4-razred-main\napredno i objektno\projekt\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\bin\Debug\anketa_forma1.exe.config
+C:\Users\ucenik\Desktop\4.raz rm\4-razred-main\napredno i objektno\projekt\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\bin\Debug\anketa_forma1.exe
+C:\Users\ucenik\Desktop\4.raz rm\4-razred-main\napredno i objektno\projekt\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\bin\Debug\anketa_forma1.pdb
+C:\Users\ucenik\Desktop\4.raz rm\4-razred-main\napredno i objektno\projekt\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.csproj.AssemblyReference.cache
+C:\Users\ucenik\Desktop\4.raz rm\4-razred-main\napredno i objektno\projekt\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.csproj.SuggestedBindingRedirects.cache
+C:\Users\ucenik\Desktop\4.raz rm\4-razred-main\napredno i objektno\projekt\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.Form1.resources
+C:\Users\ucenik\Desktop\4.raz rm\4-razred-main\napredno i objektno\projekt\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.Form2.resources
+C:\Users\ucenik\Desktop\4.raz rm\4-razred-main\napredno i objektno\projekt\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.Properties.Resources.resources
+C:\Users\ucenik\Desktop\4.raz rm\4-razred-main\napredno i objektno\projekt\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.csproj.GenerateResource.cache
+C:\Users\ucenik\Desktop\4.raz rm\4-razred-main\napredno i objektno\projekt\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.csproj.CoreCompileInputs.cache
+C:\Users\ucenik\Desktop\4.raz rm\4-razred-main\napredno i objektno\projekt\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.exe
+C:\Users\ucenik\Desktop\4.raz rm\4-razred-main\napredno i objektno\projekt\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.pdb
+C:\Users\ucenik\Desktop\4.raz rm\4-razred-main\napredno i objektno\projekt\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.Form_admin.resources
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\bin\Debug\anketa_forma1.exe.config
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\bin\Debug\anketa_forma1.exe
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\bin\Debug\anketa_forma1.pdb
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.csproj.AssemblyReference.cache
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.exe.config
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.Form1.resources
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.Form2.resources
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.Form_admin.resources
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.Properties.Resources.resources
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.csproj.GenerateResource.cache
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.csproj.CoreCompileInputs.cache
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.exe
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.pdb
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.AdminForma.resources
+C:\programeranje projekti i ucenje\4.raz github\4-razred-main\napredno i objektno\projekt v2\kod za bazu\anketa_srajfindustries\anketa_forma1\anketa_forma1\obj\Debug\anketa_forma1.DetaljiForma.resources
